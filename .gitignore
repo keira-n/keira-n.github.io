@@ -23,11 +23,7 @@ dist-ssr
 *.sln
 *.sw?
 /eslint.config.js
-/package.json
-/package-lock.json
 /portfolio.iml
 /README.md
 /tsconfig.app.json
-/tsconfig.json
 /tsconfig.node.json
-/vite.config.ts
