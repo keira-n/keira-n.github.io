@@ -1,0 +1,66 @@
+.container {
+    max-width: 1000px;
+    min-height: 800px;
+    margin: 0 auto 80px;
+    text-align: left;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(50px, 1fr));
+    gap: 12px;
+    padding: 20px;
+}
+
+.expertise-card {
+    align-items: center;
+    padding: 120px 0 0;
+}
+
+.expertise-card h2 {
+    margin: 0 0;
+    font-size: 32px;
+    color: #60a5fa;
+}
+
+.expertise-card p{
+    margin: 0 -14px;
+    font-size: 16px;
+    padding: 16px;
+}
+
+.skill-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.skill-item {
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 12px;
+    border-radius: 18px;
+    background-color: #21262d;
+    border: 1px solid #3b434d;
+    color: #c9d1d9;
+    font-size: 12px;
+    line-height: 1.4;
+    transition: background-color 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.skill-item:hover {
+    background-color: #263b55;
+    border-color: #58a6ff;
+    color: #58a6ff;
+}
+
+@media (max-width: 768px) {
+    .container {
+        grid-template-columns: 1fr;
+        gap: 16px;
+        padding: 12px;
+    }
+
+    .expertise-card {
+        padding: 18px;
+    }
+}
