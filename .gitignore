@@ -25,5 +25,3 @@ dist-ssr
 /eslint.config.js
 /portfolio.iml
 /README.md
-/tsconfig.app.json
-/tsconfig.node.json
