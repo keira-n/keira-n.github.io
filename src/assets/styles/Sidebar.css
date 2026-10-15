@@ -6,7 +6,7 @@
     height: 100vh;
     padding: 32px 20px;
     box-sizing: border-box;
-    background: #171717;
+    background: #1b1f27;
     color: #fff;
     display: flex;
     flex-direction: column;
@@ -34,8 +34,7 @@
     justify-content: center;
 
     border: none;
-    border-radius: 8px;
-    background: #222;
+    background: #1b1f27;
     color: #fff;
     font-size: 22px;
     cursor: pointer;
@@ -51,7 +50,9 @@
 }
 
 .sidebar-toggle:hover {
-    background: #444;
+    background-color: #263b55;
+    border-color: #58a6ff;
+    color: #58a6ff;
 }
 
 .sidebar-logo {
@@ -74,7 +75,6 @@
     width: 100%;
     padding: 15px 10px;
     border: none;
-    border-radius: 6px;
     background: transparent;
     color: #aaa;
     text-align: left;
@@ -89,8 +89,9 @@
 }
 
 .sidebar-nav button:hover {
-    background: #292929;
-    color: #fff;
+    background-color: #263b55;
+    border-color: #58a6ff;
+    color: #58a6ff;
 }
 
 .sidebar-footer {

@@ -10,6 +10,7 @@ import VerticalAlignTopIcon from '@mui/icons-material/VerticalAlignTop';
 import './App.css'
 import { currentYear, name } from "./components/constants";
 import { Routes, Route} from "react-router-dom";
+import { Snowfall } from '@namnguyenthanhwork/react-snowfall-effect';
 
 function Home() {
     return (
@@ -39,10 +40,21 @@ function Home() {
 function App() {
     return (
         <>
+            <div className="snow-top">
+                <Snowfall
+                    snowflakeCount={30}
+                    snowflakeShape={'star'}
+                    fps={30}
+                    bounce={false}
+                    colors={['#ffffff', '#84b2ff']}
+                    followMouse={true}
+                    wind={{ min: -0.8, max: 0.8 }}
+                    fadeEdges={true}/>
+            </div>
             <Sidebar/>
             <Routes>
                 <Route path="/" element={<Home />} />
-                <Route path="/expertises" element={<Expertises />} />
+                <Route path="/expertises" element={<Expertises/>} />
                 <Route path="/projects" element={<Projects/>} />
                 <Route path="/contact" element={<Contact/>} />
             </Routes>

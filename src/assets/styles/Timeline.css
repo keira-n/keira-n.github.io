@@ -1,6 +1,5 @@
 .timeline-section {
     padding: 100px 40px 300px;
-    background: #111318;
     color: #f4f4f5;
 }
 
@@ -39,7 +38,7 @@
 .timeline::before {
     content: "";
     position: absolute;
-    top: 0;
+    top: -50px;
     bottom: -50px;
     left: 15px;
     width: 2px;
@@ -67,25 +66,24 @@
 .timeline-marker {
     position: relative;
     z-index: 1;
-    top: 60px;
+    top: 70px;
     display: flex;
     align-items: center;
     justify-content: center;
     width: 32px;
     height: 32px;
     border: 2px solid #60a5fa;
-    border-radius: 50%;
     background: #111318;
     color: #60a5fa;
+    rotate: 45deg;
     font-size: 11px;
     font-weight: 700;
     box-shadow: 0 0 0 6px #111318;
 }
 
 .timeline-card {
-    padding: 25px;
+    padding: 20px;
     border: 1px solid #2b303a;
-    border-radius: 12px;
     background: #1b1f27;
     transition:
             transform 0.25s ease,

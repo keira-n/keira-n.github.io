@@ -5,7 +5,7 @@
     text-align: left;
     display: grid;
     grid-template-columns: repeat(2, minmax(50px, 1fr));
-    gap: 12px;
+    gap: 20px 150px;
     padding: 20px;
 }
 
@@ -35,8 +35,7 @@
 .skill-item {
     display: inline-flex;
     align-items: center;
-    padding: 6px 12px;
-    border-radius: 18px;
+    padding: 4px 6px;
     background-color: #21262d;
     border: 1px solid #3b434d;
     color: #c9d1d9;
