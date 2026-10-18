@@ -42,7 +42,8 @@ function App() {
         <>
             <div className="snow-top">
                 <Snowfall
-                    snowflakeCount={30}
+                    snowflakeCount={20}
+                    opacity={{min: 0.3, max: 0.7}}
                     snowflakeShape={'star'}
                     fps={30}
                     bounce={false}

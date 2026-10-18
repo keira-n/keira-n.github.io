@@ -1,4 +1,4 @@
-.container {
+.container-exp {
     max-width: 1000px;
     min-height: 800px;
     margin: 0 auto 80px;
@@ -52,11 +52,11 @@
     color: #58a6ff;
 }
 
-@media (max-width: 768px) {
+@media (max-width: 600px) {
     .container {
         grid-template-columns: 1fr;
         gap: 16px;
-        padding: 12px;
+        padding: 100px 16px;
     }
 
     .expertise-card {

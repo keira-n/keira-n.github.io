@@ -8,7 +8,7 @@ function Expertises() {
     const expertises = [
         {
             icon: <CodeIcon style={{color: "white"}} fontSize={"large"}/>,
-            title: "Web Development",
+            title: "FullStack Development",
             className: "webdev",
             desc: "I am familiar with the process of building fullstack web applications, " +
                 "especially the SDLC process and front+backend development",
@@ -53,7 +53,7 @@ function Expertises() {
     ];
 
     return (
-        <div className="container">
+        <div className="container-exp">
             {expertises.map((expertise) => (
                 <div
                     className={`expertise-card ${expertise.className}`}

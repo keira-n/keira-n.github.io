@@ -18,7 +18,7 @@ function Timeline(){
             date: "2026 - Current",
             title: "Teaching Assistant - 61CSE213: Software Engineering",
             subtitle: "@Vietnamese-German University",
-            desc: ""
+            desc: "Part-time"
         },
     ]
 

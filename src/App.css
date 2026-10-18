@@ -1,25 +1,5 @@
-*,
-*::before,
-*::after {
-  box-sizing: border-box;
-}
-
-#root {
-  width: 100%;
-  min-height: 100%;
-  margin: 0;
-  padding: 0;
-  background: #111318;
-
-}
-
 body {
   overflow-x: hidden;
-}
-
-h1 {
-  font-size: 40px;
-  color: #7c3aed;
 }
 
 p {
