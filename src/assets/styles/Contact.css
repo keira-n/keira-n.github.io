@@ -1,0 +1,28 @@
+.contact-container{
+    padding: 150px 0 100px;
+}
+
+.contact-container h1{
+    margin: 0 auto 80px;
+}
+
+.contact-form{
+    padding: 50px 0 100px;
+}
+
+.contact-links{
+    align-items: center;
+    padding: 10px;
+}
+
+.contact-links a{
+    padding: 0 15px;
+    color: white;
+
+}
+
+@media (max-width: 600px){
+    .contact-container {
+        padding: 120px 25px;
+    }
+}
