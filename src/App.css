@@ -6,6 +6,16 @@ p {
   font-size: 18px;
 }
 
+.pixel-snow-background {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100vh;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
 .home-container {
   display: flex;
   flex-direction: column;
@@ -23,6 +33,19 @@ p {
   width: 100%;
   min-width: 0;
   margin: 0;
+}
+
+.section-divider {
+  width: 80%;
+  max-width: 1000px;
+  height: 1px;
+  margin: 0 auto;
+  background: linear-gradient(
+          to right,
+          transparent,
+          #60a5fa,
+          transparent
+  );
 }
 
 .back-to-top {

@@ -10,7 +10,7 @@ import VerticalAlignTopIcon from '@mui/icons-material/VerticalAlignTop';
 import './App.css'
 import { currentYear, name } from "./components/constants";
 import { Routes, Route} from "react-router-dom";
-import { Snowfall } from '@namnguyenthanhwork/react-snowfall-effect';
+import PixelSnow from './components/PixelSnow';
 
 function Home() {
     return (
@@ -18,6 +18,8 @@ function Home() {
             <section id="top-section">
                 <Main />
             </section>
+
+            <div className="section-divider" />
 
             <section id="timeline-section">
                 <Timeline />
@@ -40,18 +42,29 @@ function Home() {
 function App() {
     return (
         <>
-            <div className="snow-top">
-                <Snowfall
-                    snowflakeCount={20}
-                    opacity={{min: 0.3, max: 0.7}}
-                    snowflakeShape={'star'}
-                    fps={30}
-                    bounce={false}
-                    colors={['#ffffff', '#84b2ff']}
-                    followMouse={true}
-                    wind={{ min: -0.8, max: 0.8 }}
-                    fadeEdges={true}/>
+            <div className="pixel-snow-background">
+                <PixelSnow
+                    color="#7ba6fc"
+                    variant="snowflake"
+                    density={0.5}
+                    speed={1}
+                    wind={0.25}
+                    flakeSize={0.6}
+                    pixelSize={3}
+                    glow={2}
+                    mouseInteraction
+                    sway={1.25}
+                    twinkle={0.5}
+                    accumulate={false}
+                    depth={0.6}
+                    brightness={1}
+                    fade={0.3}
+                    opacity={0.65}
+                    intro={false}
+                    lightMode={false}
+                />
             </div>
+
             <Sidebar/>
             <Routes>
                 <Route path="/" element={<Home />} />
