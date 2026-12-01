@@ -5,7 +5,8 @@
     width: 240px;
     height: 100vh;
     padding: 32px 20px;
-    background: #16171d;
+    background:  rgb(27 31 39 / 0.5);
+    backdrop-filter: blur(12px);
     box-sizing: border-box;
     border-right: 1px solid #3b434d;
     color: #fff;
