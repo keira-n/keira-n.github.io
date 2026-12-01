@@ -20,7 +20,9 @@
 
 .about-me h1 {
     color: #60a5fa;
-    margin-bottom: 24px;
+    margin-bottom: 10px;
+    font-size: clamp(32px, 5vw, 58px);
+    line-height: 1.2;
 }
 
 .socials {
@@ -52,7 +54,6 @@
     border: 1px solid #2b303a;
     background:  rgb(27 31 39 / 0.5);
     backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
 }
 
 .introduction p{

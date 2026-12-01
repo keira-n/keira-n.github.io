@@ -1,6 +1,7 @@
 import {name, age} from './constants.ts';
 import GitHubIcon from '@mui/icons-material/GitHub';
 import LinkedInIcon from '@mui/icons-material/LinkedIn';
+import GradientText from '../components/GradientText';
 import '../assets/styles/Main.css';
 
 function Main(){
@@ -15,7 +16,16 @@ function Main(){
                         <LinkedInIcon style={{color: "skyblue"}} fontSize={"large"}/></a>
                 </div>
 
-                <h1>{name} - {age}</h1>
+                <h1>
+                    <GradientText
+                        colors={["#2736ff","#3c84ff","#a8d6e5"]}
+                        animationSpeed={2}
+                        variant="linear"
+                        glow={0.4}
+                    >
+                        {name} - {age}
+                    </GradientText>
+                </h1>
                 <p>Computer Science & Engineering Student</p>
 
                 <div className="introduction">

@@ -76,7 +76,35 @@ function App() {
                 </Routes>
 
                 <footer>
-                    © {currentYear} {name}. All rights reserved.
+                    <div className="footer-tape footer-tape-top">
+                        <div className="footer-tape-track">
+                            {[0, 1].map((group) => (
+                                <div className="footer-tape-group" key={group}>
+                                    {Array.from({ length: 8 }, (_, i) => (
+                                        <p key={i}>
+                                            Copyright (C) {currentYear} {name}. All rights reserved.
+                                            <span className="separator">✦</span>
+                                        </p>
+                                    ))}
+                                </div>
+                            ))}
+                        </div>
+                    </div>
+
+                    <div className="footer-tape footer-tape-bottom">
+                        <div className="footer-tape-track">
+                            {[0, 1].map((group) => (
+                                <div className="footer-tape-group" key={group}>
+                                    {Array.from({ length: 8 }, (_, i) => (
+                                        <p key={i}>
+                                            Copyright (C) {currentYear} {name}. All rights reserved.
+                                            <span className="separator">✦</span>
+                                        </p>
+                                    ))}
+                                </div>
+                            ))}
+                        </div>
+                    </div>
                 </footer>
             </div>
         </>

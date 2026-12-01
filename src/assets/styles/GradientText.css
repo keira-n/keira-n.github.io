@@ -1,0 +1,80 @@
+.gradient-text {
+    --gt-gradient: linear-gradient(
+            90deg,
+            #2939ff,
+            #4385ff,
+            #add9e5
+    );
+    --gt-glow: 0.75;
+    --gt-border: 1.5px;
+    --gt-speed: 2s;
+
+    position: relative;
+    display: inline-block;
+    max-width: 100%;
+    isolation: isolate;
+    line-height: 1.4;
+}
+
+.gradient-text--border {
+    padding: 0.35em 0.75em;
+    border-radius: 999px;
+}
+
+.gradient-text--border::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    padding: var(--gt-border);
+    border-radius: inherit;
+    background-image: var(--gt-gradient);
+    background-size: 200% 100%;
+    animation: gradient-shift var(--gt-speed) ease-in-out infinite alternate;
+
+    mask:
+            linear-gradient(#000 0 0) content-box,
+            linear-gradient(#000 0 0) exclude;
+
+    pointer-events: none;
+}
+
+.gradient-text__inner {
+    position: relative;
+    display: inline-block;
+}
+
+.gradient-text__content {
+    display: inline-block;
+    background-image: var(--gt-gradient);
+    background-size: 200% 100%;
+    background-position: 0% 50%;
+    background-clip: text;
+    color: transparent;
+    animation: gradient-shift var(--gt-speed) ease-in-out infinite alternate;
+}
+
+.gradient-text__glow {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background-image: var(--gt-gradient);
+    background-size: 200% 100%;
+    background-position: 0% 50%;
+    background-clip: text;
+    color: transparent;
+    filter: blur(0.45em) saturate(1.8);
+    opacity: var(--gt-glow);
+    animation: gradient-shift var(--gt-speed) ease-in-out infinite alternate;
+    pointer-events: none;
+    user-select: none;
+}
+
+@keyframes gradient-shift {
+    from {
+        background-position: 0% 50%;
+    }
+
+    to {
+        background-position: 100% 50%;
+    }
+}
