@@ -30,6 +30,7 @@
 
 .timeline {
     position: relative;
+    width: 100%;
     max-width: 760px;
     margin: 0 auto;
 }
@@ -40,7 +41,7 @@
     position: absolute;
     top: -50px;
     bottom: -50px;
-    left: 15px;
+    left: 0;
     width: 2px;
     background: linear-gradient(
             to bottom,
@@ -52,9 +53,7 @@
 
 .timeline-item {
     position: relative;
-    display: grid;
-    grid-template-columns: 42px minmax(0, 1fr);
-    gap: 20px;
+    width: 100%;
     padding-bottom: 50px;
 }
 
@@ -64,9 +63,10 @@
 
 /* Marker */
 .timeline-marker {
-    position: relative;
+    position: absolute;
     z-index: 1;
     top: 70px;
+    left: -16px;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -81,10 +81,17 @@
     box-shadow: 0 0 0 6px #111318;
 }
 
+/* Cards */
 .timeline-card {
+    width: 85%;
+    margin-left: auto;
+    margin-right: auto;
+    box-sizing: border-box;
+
     padding: 20px;
     border: 1px solid #2b303a;
     background: #1b1f27;
+
     transition:
             transform 0.25s ease,
             border-color 0.25s ease,
@@ -132,17 +139,20 @@
         margin-bottom: 40px;
     }
 
+    .timeline {
+        padding-left: 44px;
+    }
+
     .timeline-item {
-        grid-template-columns: 34px minmax(0, 1fr);
-        gap: 14px;
         padding-bottom: 24px;
     }
 
     .timeline::before {
-        left: 16px;
+        left: 15px;
     }
 
     .timeline-marker {
+        left: -44px;
         width: 34px;
         height: 34px;
         font-size: 10px;
