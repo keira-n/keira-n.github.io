@@ -9,8 +9,9 @@ import VerticalAlignTopIcon from '@mui/icons-material/VerticalAlignTop';
 
 import './App.css'
 import { currentYear, name } from "./components/constants";
-import { Routes, Route} from "react-router-dom";
+import {Routes, Route, useLocation} from "react-router-dom";
 import PixelSnow from './components/PixelSnow';
+import {useEffect} from "react";
 
 function Home() {
     return (
@@ -40,6 +41,16 @@ function Home() {
 }
 
 function App() {
+    const { pathname } = useLocation();
+
+    useEffect(() => {
+        window.scrollTo({
+            top: 0,
+            left: 0,
+            behavior: "instant",
+        });
+    }, [pathname]);
+
     return (
         <>
             <div className="pixel-snow-background">
