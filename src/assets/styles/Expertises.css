@@ -10,8 +10,13 @@
 }
 
 .expertise-card {
+    margin: 120px 0 0;
     align-items: center;
-    padding: 120px 0 0;
+    padding: 20px;
+    border: 1px solid #2b303a;
+    background:  rgb(27 31 39 / 0.5);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
 }
 
 .expertise-card h2 {

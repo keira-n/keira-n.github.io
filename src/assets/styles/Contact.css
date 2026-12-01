@@ -13,12 +13,26 @@
 .contact-links{
     align-items: center;
     padding: 10px;
+    margin-bottom: 50px;
 }
 
 .contact-links a{
     padding: 0 15px;
     color: white;
 
+}
+
+.section-divider {
+    width: 80%;
+    max-width: 1000px;
+    height: 1px;
+    margin: 0 auto;
+    background: linear-gradient(
+            to right,
+            transparent,
+            #60a5fa,
+            transparent
+    );
 }
 
 @media (max-width: 600px){

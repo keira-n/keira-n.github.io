@@ -1,57 +1,84 @@
+.container-project-h {
+    padding: 150px 0 100px;
+}
+
 .container-project {
     max-width: 1000px;
-    min-height: 800px;
-    margin-left: auto;
-    margin-right: auto;
-    text-align: left;
+    margin: 0 auto;
     display: grid;
-    grid-template-columns: repeat(2, minmax(50px, 1fr));
-    gap: 100px 100px;
-    padding: 120px 50px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 60px;
+    padding: 0 50px;
+    text-align: left;
+    box-sizing: border-box;
 }
 
 .project-card {
-    max-width: fit-content;
-    max-height: fit-content;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+    box-sizing: border-box;
     padding: 20px;
-    align-items: center;
     text-decoration: none;
-    border: 1px solid #3b434d;
+    border: 1px solid #2b303a;
+    background:  rgb(27 31 39 / 0.5);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    transition:
+            background-color 0.2s ease,
+            border-color 0.2s ease,
+            transform 0.2s ease;
 }
 
 .project-card:hover {
     background-color: #263b55;
     border-color: #58a6ff;
-    color: #58a6ff;
     transform: scale(1.02) translateZ(0);
 }
 
-.project-card img{
+.project-card img {
     display: block;
-    margin-left: auto;
-    margin-right: auto;
-    width: auto;
+    width: 100%;
     height: 250px;
+    margin: 0 auto;
     object-fit: cover;
 }
 
 .project-card h2 {
-    margin: 0 0;
-    font-size: 32px;
+    width: 100%;
+    margin: 10px 0 0;
+    font-size: 25px;
     color: #60a5fa;
+    text-align: left;
 }
 
-.project-card p{
-    margin: 0 -14px;
-    font-size: 16px;
+.project-card p {
+    width: 100%;
+    margin: 0;
+    padding: 18px 0;
+    box-sizing: border-box;
+    font-size: 14px;
+    line-height: 1.7;
     color: white;
-    padding: 16px;
+    text-align: left;
+}
+
+.project-date {
+    display: block;
+    margin: 8px 0 0;
+    color: #9ca3af;
+    font-size: 12px;
 }
 
 .tag-list {
     display: flex;
     flex-wrap: wrap;
+    justify-content: flex-start;
+    width: 100%;
     gap: 8px;
+    padding: 0;
+    box-sizing: border-box;
 }
 
 .tag-item {
@@ -63,24 +90,105 @@
     color: #c9d1d9;
     font-size: 12px;
     line-height: 1.4;
-    transition: background-color 0.2s ease,
-    border-color 0.2s ease,
-    color 0.2s ease;
+    transition:
+            background-color 0.2s ease,
+            border-color 0.2s ease,
+            color 0.2s ease;
+}
+
+.project-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 16px;
+}
+
+.project-links a {
+    color: #60a5fa;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.project-links a:hover {
+    color: #93c5fd;
+    text-decoration: underline;
+}
+
+.research-heading {
+    margin: 250px 0 150px;
+}
+
+.sort-projects {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    max-width: 1000px;
+    padding: 120px 50px 20px;
+    margin: 0 auto;
+    gap: 15px;
+    box-sizing: border-box;
+}
+
+.sort-projects h2 {
+    color: #c9d1d9;
+    font-size: 20px;
+}
+
+.sort-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 10px;
+    background-color: #21262d;
+    border: 1px solid #3b434d;
+    color: #c9d1d9;
+    font-size: 16px;
+    cursor: pointer;
+    z-index: 1002;
+}
+
+.sort-button:hover {
+    background-color: #263b55;
+    border-color: #58a6ff;
+    color: #58a6ff;
 }
 
 @media (max-width: 600px) {
+    .container-project-h {
+        padding: 100px 0 60px;
+    }
+
     .container-project {
         grid-template-columns: 1fr;
-        gap: 50px;
-        padding: 100px 16px;
+        gap: 40px;
+        padding: 20px 16px;
     }
 
     .project-card {
         padding: 18px;
     }
 
-    .project-card img{
+    .project-card img {
+        width: 100%;
+        height: 220px;
+    }
+
+    .project-card h2 {
+        font-size: 21px;
+    }
+
+    .sort-projects {
         max-width: 100%;
-        max-height: 100%;
+        padding: 60px 16px 20px;
+    }
+
+    .sort-projects h2 {
+        font-size: 16px;
+    }
+
+    .research-heading {
+        margin-top: 70px;
     }
 }

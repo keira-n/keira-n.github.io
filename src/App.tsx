@@ -65,17 +65,20 @@ function App() {
                 />
             </div>
 
-            <Sidebar/>
-            <Routes>
-                <Route path="/" element={<Home />} />
-                <Route path="/expertises" element={<Expertises/>} />
-                <Route path="/projects" element={<Projects/>} />
-                <Route path="/contact" element={<Contact/>} />
-            </Routes>
+            <div className="app-content">
+                <Sidebar/>
 
-            <footer>
-                © {currentYear} {name}. All rights reserved.
-            </footer>
+                <Routes>
+                    <Route path="/" element={<Home />} />
+                    <Route path="/expertises" element={<Expertises/>} />
+                    <Route path="/projects" element={<Projects/>} />
+                    <Route path="/contact" element={<Contact/>} />
+                </Routes>
+
+                <footer>
+                    © {currentYear} {name}. All rights reserved.
+                </footer>
+            </div>
         </>
     );
 }
