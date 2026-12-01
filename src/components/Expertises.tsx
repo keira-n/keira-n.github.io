@@ -25,7 +25,7 @@ function Expertises() {
             desc: "With the completion of the applications, I can help set up DevOps testing, " +
                 "system automations, deployment, and CI/CD pipelines",
             skills: [
-                "Git", "Azure", "AWS", "Google Cloud", "Ansible", "Snowflake", "Docker", "Pandas"
+                "Git", "Azure", "AWS", "Google Cloud", "Snowflake", "Docker",
             ]
         },
         {
@@ -36,7 +36,7 @@ function Expertises() {
                 "in AIoT and robotic operations",
             skills: [
                 "Arduino", "Raspberry Pi",
-                "Universal Robots (ROS2, MoveIt)"
+                "ROS2", "Machine Learning"
             ]
         },
         {

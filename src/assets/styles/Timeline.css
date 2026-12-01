@@ -41,7 +41,7 @@
     position: absolute;
     top: -50px;
     bottom: -50px;
-    left: 0;
+    left: -1px;
     width: 2px;
     background: linear-gradient(
             to bottom,
@@ -132,37 +132,56 @@
 /* Mobile */
 @media (max-width: 600px) {
     .timeline-section {
-        padding: 72px 20px;
+        padding: 72px 16px;
     }
 
     .timeline-heading {
         margin-bottom: 40px;
+        padding-bottom: 20px;
     }
 
     .timeline {
-        padding-left: 44px;
-    }
-
-    .timeline-item {
-        padding-bottom: 24px;
+        width: 100%;
+        max-width: 100%;
+        margin: 0 auto;
     }
 
     .timeline::before {
-        left: 15px;
+        left: 5px;
+        top: -30px;
+        bottom: -30px;
+    }
+
+    .timeline-item {
+        width: 100%;
+        padding-bottom: 28px;
     }
 
     .timeline-marker {
-        left: -44px;
-        width: 34px;
-        height: 34px;
+        left: -6px;
+        top: 35px;
+        width: 25px;
+        height: 25px;
         font-size: 10px;
     }
 
     .timeline-card {
-        padding: 18px;
+        width: 80%;
+        margin: 0 auto;
+        padding: 16px;
+        box-sizing: border-box;
     }
 
     .timeline-card h3 {
-        font-size: 18px;
+        font-size: 17px;
+    }
+
+    .timeline-card h4 {
+        font-size: 13px;
+    }
+
+    .timeline-card p {
+        font-size: 13px;
+        line-height: 1.7;
     }
 }
